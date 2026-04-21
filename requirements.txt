@@ -1,0 +1,12 @@
+torch
+torchvision
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-core==0.2.43
+langchain-groq==0.1.10
+langchain-huggingface==0.0.3
+faiss-cpu
+sentence-transformers
+PyMuPDF
+streamlit
+python-dotenv
