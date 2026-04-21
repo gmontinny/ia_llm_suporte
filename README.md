@@ -77,6 +77,7 @@ Para tornar o chatbot mais "inteligente" e preciso, foram implementadas as segui
 3. **Configure as variáveis de ambiente**:
    - Renomeie o arquivo `.env.example` para `.env`.
    - Adicione sua `GROQ_API_KEY` no arquivo.
+   - **Aviso de Segurança**: Nunca faça commit do arquivo `.env`. Ele já está listado no `.gitignore` para sua proteção.
 
 4. **Adicione seus documentos**:
    - Coloque os arquivos PDF que servirão de base de conhecimento na pasta `documento/`.
